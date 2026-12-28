@@ -1,0 +1,16 @@
+# Nonaktifkan Directory Listing di semua folder
+Options -Indexes
+
+# Lindungi file sensitif (.sql, .md, .log) dari akses publik langsung saat di-hosting
+<FilesMatch "\.(sql|md|log|bak)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Pastikan PHP memproses UTF-8
+AddDefaultCharset UTF-8

@@ -1,0 +1,28 @@
+# Dependensi & build
+/vendor/
+node_modules/
+
+# Konfigurasi lokal / rahasia
+.env
+.env.*
+!.env.example
+config/database.hosting.php
+config/*.local.php
+*.local.php
+
+# Upload & file runtime
+/uploads/
+storage/logs/
+*.log
+
+# Arsip pengumpulan / backup lokal
+*.zip
+*.rar
+*.7z
+_PENGUMPULAN_UAS/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
